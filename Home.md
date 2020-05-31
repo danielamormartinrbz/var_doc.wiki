@@ -5,6 +5,8 @@ The IMXRT Module contains a crossover MCU from NXP capable of runnign from real 
 
 ![imagen1](https://user-images.githubusercontent.com/19773555/83347890-71b61880-a328-11ea-8fc4-045bdddad21a.JPG)
 
+The processor has a flexible I/O capable of implementing different interfaces.
+
 ## Features
 * IMXRT Module
   * i.MX RT1050/RT1060 crossover MCU
