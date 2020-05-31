@@ -168,7 +168,20 @@ The MCU can be debugged using SWD which is exposed in the M.2 connector and also
 
 ![imagen12](https://user-images.githubusercontent.com/19773555/83354488-50215500-a359-11ea-8b5c-ef3d6cc7f06e.JPG)
 
+## Boot
+By default the module boots from internal QSPI memory.
+
+When requiring the SD booting tie the Boot pin the the expansion connector directly to 3V3. If using a resistor do not place a value larger than 1k.
+
+The boot media when booting from SD is the SD1 interface exposed in the M.2 connector. Refer to the SW manual on instructions on how to generate an image for SD booting.
+
 ## Display
+
+The MCU can drive a display up to XXX by XXX pixel @YY FPS. Be aware that versions without external memory can drive displays as large as the internal buffer reserved for them, which is smaller that the maximum resolution available.
+
+The display signals are available in the FPC expansion connector, including display Enable (EN) and a PWM for brightness control.
+
+![imagen13](https://user-images.githubusercontent.com/19773555/83355153-e192c600-a35d-11ea-8dd7-849d71c29d16.JPG)
 
 ## Camera
 
