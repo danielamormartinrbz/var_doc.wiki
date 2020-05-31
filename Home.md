@@ -1,3 +1,5 @@
+[[__TOC__]]
+
 # Functional description
 
 ## Overview
@@ -38,12 +40,27 @@ The processor has a flexible I/O capable of implementing different interfaces.
 ![imagen2](https://user-images.githubusercontent.com/19773555/83348482-5f8aa900-a32d-11ea-82c2-826fa2ed0506.JPG)
 
 ## Power
+The module has three power supply inputs, each one powers a different domain in the MCU:
+
+| power domain | M.2 Pin  | Description |
+|---|---|---|
+| Main 3V3  | 2,4,5  | Main power supply for the MCU and memories |
+| SNVS Backup | 8  | Bakcup power for the RTC and security related peripherals in the MCU |
+| Analog 3V3  | 10  | Power supply for the ADCs |
+
+Main 3V3 and SNVS are needed for module to work. If the aplication does not need to backcup the RTC when the power is removed, both supplies can be connected to the same external power supply.
+
+Analog 3V3 is needed when the ADCs are used. This can be connected to Main 3V3, but if a precise meassurement is needed provide a filtered power supply to this pin.
+
+For details regarding the power supplies and modile power consumption consult Electrical characteristics chapter.
 
 ## Pinout
 
 ### Pin marking
 
 ### Pin description
+
+## LEDs
 
 ## Debug
 
