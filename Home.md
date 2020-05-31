@@ -48,13 +48,22 @@ The module has three power supply inputs, each one powers a different domain in 
 
 Main 3V3 and SNVS are needed for module to work. If the aplication does not need to backcup the RTC when the power is removed, both supplies can be connected to the same external power supply.
 
-Analog 3V3 is needed when the ADCs are used. This can be connected to Main 3V3, but if a precise meassurement is needed provide a filtered power supply to this pin.
+Place a 100nF and 10uF capacitor for Main 3V3. When using a battery select low leackage capacitors in SNVS in order to maximize battery life.
+
+Analog 3V3 is needed when the ADCs are used. This can be connected to Main 3V3, but if a precise meassurement is needed provide a filtered power supply to this pin or supply it from an LDO.
+
+![imagen3](https://user-images.githubusercontent.com/19773555/83353605-f8ccb600-a353-11ea-948d-aa545f6b8f64.JPG)
 
 For details regarding the power supplies and modile power consumption consult [Electrical characteristics chapter](https://github.com/danielamormartinrbz/var_doc/wiki/Home/_edit#electrical-characteristics).
 
 ## Pinout
 
-### Pin marking
+### Pin location
+
+#### M.2 Connector
+![imagen9](https://user-images.githubusercontent.com/19773555/83353844-793fe680-a355-11ea-9e4d-7b925e4d71c2.JPG)
+
+#### FPC expansion connector
 
 ### Pin description
 
