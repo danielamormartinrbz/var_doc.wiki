@@ -147,11 +147,12 @@ For details regarding the power supplies and modile power consumption consult [E
 
 #### Internal
 
-Internal	PIN	FUNC	ALT	ALT1	ALT2	ALT3	INTERFACE
-1	M5	UART4_RX	GPIO	-	-	-	INTERNAL
-2	L5	UART4_TX	GPIO	-	-	-	INTERNAL
-3	-	SEMC	-	-	-	-	INTERNAL
-4	-	FLEXSPI	-	-	-	-	INTERNAL
+| Internal | PIN | FUNC     | ALT  | ALT1 | ALT2 | ALT3 | INTERFACE |
+|----------|-----|----------|------|------|------|------|-----------|
+| 1        | M5  | UART4_RX | GPIO | -    | -    | -    | INTERNAL  |
+| 2        | L5  | UART4_TX | GPIO | -    | -    | -    | INTERNAL  |
+| 3        | -   | SEMC     | -    | -    | -    | -    | INTERNAL  |
+| 4        | -   | FLEXSPI  | -    | -    | -    | -    | INTERNAL  |
 
 ## LEDs
 The board contain two LEDs:
