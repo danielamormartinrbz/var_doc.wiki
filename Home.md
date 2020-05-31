@@ -65,7 +65,13 @@ For details regarding the power supplies and modile power consumption consult [E
 
 #### FPC expansion connector
 
+![imagen10](https://user-images.githubusercontent.com/19773555/83353881-d2a81580-a355-11ea-9c9a-f4ac5becfcc9.JPG)
+
 ### Pin description
+
+#### M.2 Connector
+
+#### FPC expansion connector
 
 ## LEDs
 
