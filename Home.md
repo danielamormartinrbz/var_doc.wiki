@@ -33,6 +33,8 @@ The IMXRT Module contains a crossover MCU from NXP capable of runnign from real 
 
 ## Block diagram
 
+![imagen2](https://user-images.githubusercontent.com/19773555/83348482-5f8aa900-a32d-11ea-82c2-826fa2ed0506.JPG)
+
 ## Power
 
 ## Pinout
