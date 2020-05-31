@@ -193,4 +193,6 @@ The MCU can be debugged using SWD which is exposed in the M.2 connector and also
 
 ## Footprint
 
+## Compatible connectors
+
 # Reference schematics
