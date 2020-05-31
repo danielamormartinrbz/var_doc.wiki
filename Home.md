@@ -1,6 +1,9 @@
 # Functional description
 
 ## Overview
+The IMXRT Module contains a crossover MCU from NXP capable of runnign from real time applications alogn with complex GUIs. Low power artificial intelligence task can be implemented using the NXP/ARM NN libraries.
+
+![imagen1](https://user-images.githubusercontent.com/19773555/83347890-71b61880-a328-11ea-8fc4-045bdddad21a.JPG)
 
 ## Features
 * IMXRT Module
@@ -22,6 +25,8 @@
 * 2 ADC
 * 90 configurable I/O
 * FreeRTOS support
+* Multiple graphic libraries available
+* Artificial intelligence libraries support
 * MCUXpresso example projects
 * uCpython support
 * uCLinux support
