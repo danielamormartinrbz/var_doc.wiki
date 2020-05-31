@@ -3,6 +3,28 @@
 ## Overview
 
 ## Features
+* IMXRT Module
+  * i.MX RT1050/RT1060 crossover MCU
+  * Arm® Cortex®-M7 core at 600 MHz.
+  * 512KB/1MB internal RAM memory
+  * Optional external RAM memory up to 64MB
+  * External flash memory
+  * Optional EdgeLock SE050 Plug & Trust security authenticator EAL 6+ certified
+  * M.2 main connector and FPC expansion connector
+  * Boot from internal flash memory or external SD card
+* Power and controlled LED
+* Single 3V3 power supply
+* Wakeup signal for ultralow power design
+* 10/100 Ethernet using RGMII and MDIO
+* USB Host and OTG
+* 16 bit color display
+* 8 bit CMOS camera bus
+* 2 ADC
+* 90 configurable I/O
+* FreeRTOS support
+* MCUXpresso example projects
+* uCpython support
+* uCLinux support
 
 ## Block diagram
 
