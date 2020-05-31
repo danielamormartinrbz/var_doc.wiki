@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Functional description
 
 ## Overview
@@ -52,7 +50,7 @@ Main 3V3 and SNVS are needed for module to work. If the aplication does not need
 
 Analog 3V3 is needed when the ADCs are used. This can be connected to Main 3V3, but if a precise meassurement is needed provide a filtered power supply to this pin.
 
-For details regarding the power supplies and modile power consumption consult Electrical characteristics chapter.
+For details regarding the power supplies and modile power consumption consult [Electrical characteristics chapter](https://github.com/danielamormartinrbz/var_doc/wiki/Home/_edit#electrical-characteristics).
 
 ## Pinout
 
